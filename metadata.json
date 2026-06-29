@@ -1,0 +1,6 @@
+{
+  "name": "Fitness Evolution",
+  "description": "Um aplicativo moderno e premium de calistenia, treinos em casa e evolução física focado em consistência e hábitos saudáveis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

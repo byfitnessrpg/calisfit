@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Base resets & styles */
+html, body, #root {
+  height: 100%;
+  background-color: #000000;
+  color: #f8fafc;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+  background-image: 
+    radial-gradient(at 50% 0%, rgba(14, 165, 233, 0.08) 0px, transparent 60%),
+    radial-gradient(at 0% 100%, rgba(14, 165, 233, 0.03) 0px, transparent 50%),
+    linear-gradient(rgba(255, 255, 255, 0.003) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.003) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 20px 20px, 20px 20px;
+}
+
+/* Hunter Systems & Neon Glow */
+.neon-border-blue {
+  border: 1px solid rgba(14, 165, 233, 0.5);
+  box-shadow: 0 0 20px rgba(14, 165, 233, 0.25), inset 0 0 15px rgba(14, 165, 233, 0.08);
+}
+
+.neon-border-purple {
+  border: 1px solid rgba(168, 85, 247, 0.5);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.25), inset 0 0 15px rgba(168, 85, 247, 0.08);
+}
+
+.neon-border-red {
+  border: 1px solid rgba(239, 68, 68, 0.5);
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.25), inset 0 0 15px rgba(239, 68, 68, 0.08);
+}
+
+.neon-text-blue {
+  color: #00d2ff;
+  text-shadow: 0 0 10px rgba(0, 210, 255, 0.8), 0 0 2px rgba(255, 255, 255, 0.9);
+}
+
+.neon-text-purple {
+  color: #c084fc;
+  text-shadow: 0 0 10px rgba(192, 132, 252, 0.8);
+}
+
+.glow-card-blue {
+  background: linear-gradient(135deg, #09090c 0%, #111116 100%);
+  border: 1px solid rgba(14, 165, 233, 0.3);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.8), 0 0 20px rgba(14, 165, 233, 0.15);
+}
+
+.cyber-grid {
+  background-size: 20px 20px;
+  background-image: 
+    linear-gradient(to right, rgba(255,255,255,0.01) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.01) 1px, transparent 1px);
+}
+
+.cyber-grid-light {
+  background-size: 20px 20px;
+  background-image: 
+    linear-gradient(to right, rgba(14, 165, 233, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 165, 233, 0.04) 1px, transparent 1px);
+}
+
+/* Hide scrollbars but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Animation Keyframes */
+@keyframes pushup {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(16px); }
+}
+
+@keyframes squat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(24px); }
+}
+
+@keyframes jjArms {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-50deg); }
+}
+
+@keyframes jjLegs {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(1.15); }
+}
+
+@keyframes crunchRotate {
+  0%, 100% { transform: rotate(0deg) translateY(0); }
+  50% { transform: rotate(-22deg) translateY(-6px); }
+}
+
+@keyframes lungeDown {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(18px); }
+}
+
+@keyframes gluteUp {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-16px); }
+}
+
+@keyframes dipDown {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(15px); }
+}
+
+@keyframes particleFly {
+  0% { opacity: 1; transform: translate(0, 0) scale(1); }
+  100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(0); }
+}
+
+/* Custom classes for animations */
+.animate-pushup {
+  animation: pushup 2s ease-in-out infinite;
+}
+.animate-squat {
+  animation: squat 2s ease-in-out infinite;
+}
+.animate-jjArms {
+  animation: jjArms 1s ease-in-out infinite;
+}
+.animate-jjLegs {
+  animation: jjLegs 1s ease-in-out infinite;
+}
+.animate-crunchRotate {
+  animation: crunchRotate 2s ease-in-out infinite;
+}
+.animate-lungeDown {
+  animation: lungeDown 2s ease-in-out infinite;
+}
+.animate-gluteUp {
+  animation: gluteUp 2s ease-in-out infinite;
+}
+.animate-dipDown {
+  animation: dipDown 2s ease-in-out infinite;
+}
